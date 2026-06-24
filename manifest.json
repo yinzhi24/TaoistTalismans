@@ -1,0 +1,16 @@
+{
+  "id": "taoist_talismans",
+  "name": "Taoist Talismans",
+  "author": [
+    "Zinaida"
+  ],
+  "description": "Adds Talismans, second enhancements that occupy the seal slot",
+  "prefix": "tt",
+  "main_file": "taoist_talismans.lua",
+  "priority": 0,
+  "badge_colour": "F2C14E",
+  "version": "1.0.0",
+  "dependencies": [
+    "Steamodded"
+  ]
+}
